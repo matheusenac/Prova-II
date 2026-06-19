@@ -1,0 +1,61 @@
+.logo {
+  color: #00a0ff;
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: -1px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+body {
+      background-color: #f4f6f9; /* Fundo cinza bem claro para destacar o card branco */
+      color: #333333;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    
+    .register-card {
+      background-color: #ffffff; /* Fundo do card totalmente branco */
+      border: 1px solid #e0e0e0;
+      border-radius: 12px;
+    }
+
+    /* Botão Azul inspirado na identidade visual anterior */
+    .btn-primary-custom {
+      background-color: #00a0ff;
+      border: none;
+      font-weight: bold;
+      color: #ffffff;
+      transition: background 0.2s;
+    }
+
+    .btn-primary-custom:hover {
+      background-color: #008cd4;
+      color: #ffffff;
+    }
+
+    /* Estilização limpa para os inputs */
+    .form-control {
+      background-color: #ffffff;
+      border: 1px solid #cccccc;
+      color: #333333;
+    }
+
+    .form-control:focus {
+      background-color: #ffffff;
+      border-color: #00a0ff;
+      color: #333333;
+      box-shadow: 0 0 0 0.25rem rgba(0, 160, 255, 0.25);
+    }
+
+    .link-custom {
+      color: #00a0ff;
+      text-decoration: none;
+    }
+
+    .link-custom:hover {
+      text-decoration: underline;
+    }

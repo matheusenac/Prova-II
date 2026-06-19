@@ -1,0 +1,50 @@
+CREATE DATABASE IF NOT EXISTS locadora_plataforma_db;
+USE locadora_plataforma_db;
+
+-- 1. Tabela de Filmes (com caminho da imagem/poster)
+CREATE TABLE filmes (
+    id_filme INT AUTO_INCREMENT,
+    titulo VARCHAR(100) NOT NULL,
+    ano_lancamento INT,
+    categoria VARCHAR(50) NOT NULL,
+    preco_locacao DECIMAL(5,2) NOT NULL,
+    quantidade_copias INT DEFAULT 1,
+    caminho_imagem VARCHAR(255) DEFAULT NULL, -- Ex: '/imagens/posters/matrix.jpg'
+    CONSTRAINT pk_filmes PRIMARY KEY (id_filme)
+);
+
+-- 2. Tabela de Clientes (com Login e Senha para a plataforma)
+CREATE TABLE clientes (
+    id_cliente INT AUTO_INCREMENT,
+    nome VARCHAR(100) NOT NULL,
+    email VARCHAR(100) NOT NULL UNIQUE, -- O email será usado como Login
+    senha VARCHAR(255) NOT NULL,        -- Armazenará o hash criptografado da senha
+    telefone VARCHAR(20),
+    data_cadastro DATE DEFAULT (CURRENT_DATE),
+    CONSTRAINT pk_clientes PRIMARY KEY (id_cliente)
+);
+CREATE TABLE locacoes (
+    id_cliente INT,
+    id_filme INT,
+    data_locacao DATETIME DEFAULT CURRENT_TIMESTAMP,
+    data_devolucao DATE NOT NULL,
+    CONSTRAINT pk_locacoes PRIMARY KEY (id_cliente, id_filme, data_locacao), 
+    CONSTRAINT fk_locacoes_clientes FOREIGN KEY (id_cliente) REFERENCES clientes(id_cliente) ON DELETE RESTRICT,
+    CONSTRAINT fk_locacoes_filmes FOREIGN KEY (id_filme) REFERENCES filmes(id_filme) ON DELETE RESTRICT
+);
+
+select * from clientes;
+select * from locacoes;
+
+INSERT INTO filmes (titulo, ano_lancamento, categoria, preco_locacao, quantidade_copias, caminho_imagem) VALUES 
+('Star Wars: Episódio IV - Uma Nova Esperança', 1977, 'Ficção Científica', 3.50, 4, 'img/star-wars-ep4.jpg'),
+('Star Wars: Episódio V - O Império Contra-Ataca', 1980, 'Ficção Científica', 3.50, 3, 'img/star-wars-ep5.jpg'),
+('O Senhor dos Anéis: A Sociedade do Anel', 2001, 'Fantasia', 4.90, 5, 'img/senhor-dos-aneis-1.jpg'),
+('Batman: O Cavaleiro das Trevas', 2008, 'Ação', 4.90, 6, 'img/batman-cavaleiro-trevas.jpg'),
+('Pulp Fiction: Tempo de Violência', 1994, 'Policial', 3.50, 2, 'img/pulp-fiction.jpg'),
+('Michael', 2026, 'Drama', 9.90, 8, 'img/michael.jpg'),
+('O Iluminado', 1980, 'Terror', 3.50, 2, 'img/o-iluminado.jpg'),
+('Homem Aranha', 2002, 'Aventura', 4.90, 4, 'img/homem-aranha.jpg');
+
+select * from filmes;
+SELECT * FROM filmes WHERE id_filme=1;

@@ -1,0 +1,55 @@
+.logo {
+  color: #00a0ff;
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: -1px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+body {
+      background-color: #ffffff;
+      color: #111111;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    
+    .login-card {
+      background-color: #ffffff;
+      border: 1px solid #2d2d2d;
+      border-radius: 12px;
+    }
+
+    .btn-primary-custom {
+      background-color: #00a0ff;
+      color: #fff;
+      border: none;
+      font-weight: bold;
+      transition: background 0.2s;
+    }
+
+    .btn-primary-custom:hover {
+      background-color: #008cd4;
+      color: #fff;
+    }
+
+    .form-control {
+      border: 1px solid #3d3d3d;
+    }
+
+    .form-control:focus {
+      border-color: #00a0ff;
+      box-shadow: 0 0 0 0.25rem rgba(0, 160, 255, 0.25);
+    }
+
+    .link-custom {
+      color: #00a0ff;
+      text-decoration: none;
+    }
+
+    .link-custom:hover {
+      text-decoration: underline;
+    }

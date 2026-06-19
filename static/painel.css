@@ -1,0 +1,68 @@
+/* Reset básico para garantir que não haja margens indesejadas */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif; /* Substitua pela fonte de sua preferência */
+}
+
+/* Estilização do Cabeçalho principal */
+.main-header {
+    background-color: black;
+    color: white;
+  display: flex;
+  justify-content: space-between; /* Joga a logo para a esquerda e os botões para a direita */
+  align-items: center;
+  padding: 15px 40px; 
+  width: 100%;
+}
+
+.logo {
+  color: #00a0ff;
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: -1px;
+  display: flex;
+  align-items: center;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.nav-actions{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.session {
+  margin-top: 15px;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 16px;
+  transition: background 0.2s ease;
+}
+
+.btn-login {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+  transition: background 0.2s ease;
+}
+
+.btn-login:hover {
+  color: #e4e4e4; /* Inverte as cores no hover para feedback visual */
+}
+.btn-alugar {
+  background-color: #00a0ff; /* Azul vivo idêntico ao da imagem */
+  color: #ffffff;
+  text-decoration: none;
+  padding: 10px;
+  border-radius: 8px; /* Bordas arredondadas do botão azul */
+  font-weight: bold;
+  font-size: 12px;
+  transition: background 0.2s ease;
+}
+
+.btn-alugar:hover {
+  background-color: #057abe; /* Inverte as cores no hover para feedback visual */
+}

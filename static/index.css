@@ -1,0 +1,71 @@
+/* Reset básico para garantir que não haja margens indesejadas */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif; /* Substitua pela fonte de sua preferência */
+}
+
+body{
+    background-image: url(img/michael\ poster1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* Estilização do Cabeçalho principal */
+.main-header {
+    background-color: black;
+  display: flex;
+  justify-content: space-between; /* Joga a logo para a esquerda e os botões para a direita */
+  align-items: center;
+  padding: 15px 40px; 
+  width: 100%;
+}
+
+.logo {
+  color: #00a0ff;
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: -1px;
+  display: flex;
+  align-items: center;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Botão "Assine já" (Azul) */
+.btn-subscribe {
+  background-color: #00a0ff; /* Azul vivo idêntico ao da imagem */
+  color: #ffffff;
+  text-decoration: none;
+  padding: 10px 24px;
+  border-radius: 8px; /* Bordas arredondadas do botão azul */
+  font-weight: bold;
+  font-size: 16px;
+  transition: background 0.2s ease;
+}
+
+.btn-subscribe:hover {
+  background-color: #008cd4; /* Efeito hover discretamente mais escuro */
+}
+
+.btn-login {
+  background-color: #00a0ff; /* Azul vivo idêntico ao da imagem */
+  color: #ffffff;
+  text-decoration: none;
+  padding: 10px 24px;
+  border-radius: 8px; /* Bordas arredondadas do botão azul */
+  font-weight: bold;
+  font-size: 16px;
+  transition: background 0.2s ease;
+}
+
+.btn-login:hover {
+  background-color: #008cd4;
+  color: #ffffff; /* Inverte as cores no hover para feedback visual */
+}
